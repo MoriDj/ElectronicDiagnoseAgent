@@ -1,23 +1,20 @@
-# Electronics Prompt Pack for VSCode
+# ElectronicDiagnoseAgent
+Multi-Agent system for systematic electronics fault diagnosis.
 
-Dieses Paket enthält:
-- globale Custom Instructions
-- einen Master-Prompt für die Rasierer-Diagnose
-- wiederverwendbare Skills für agentische Elektronik-Fehlersuche
+This repository bundles the agent instructions, prompt pack, reusable skills, and analysis artifacts for structured PCB troubleshooting.
 
-## Empfohlene Nutzung
-1. Öffne das Projekt in VSCode.
-2. Nutze `AGENT_CUSTOM_INSTRUCTIONS.md` als globale Agent-/System-Anweisung.
-3. Starte dann `PROMPT_RASIERER_DIAGNOSE.md` als konkreten Task.
-4. Lasse den Agenten die Skills aus `skills/` passend je Phase verwenden.
-5. Die Ergebnisse sollen in `analysis/` geschrieben werden.
+## Use
+1. Open the project in VS Code.
+2. Use `.github/agents/ElektronikDiagnoseAgent.agent.md` as the main agent instruction source.
+3. Start `PROMPT_RASIERER_DIAGNOSE.md` for the concrete diagnosis task.
+4. Let the agent use the skills in `.github/skills/` as needed by phase.
+5. Write findings into `analysis/`.
 
-## Struktur
-- `AGENT_CUSTOM_INSTRUCTIONS.md`
+## Structure
+- `.github/agents/ElektronikDiagnoseAgent.agent.md`
 - `PROMPT_RASIERER_DIAGNOSE.md`
-- `skills/.../SKILL.md`
-- `analysis/` für die erzeugten Zwischen- und Endergebnisse
+- `.github/skills/.../SKILL.md`
+- `analysis/` for intermediate and final results
 
-## Hinweis
-Dieses Paket ist bewusst so aufgebaut, dass der Agent intern stark schrittweise arbeiten kann,
-nach außen aber nur belastbare technische Zwischenergebnisse ausgibt.
+## Note
+The repository is intentionally structured for stepwise internal reasoning while exposing only concise technical outputs.

@@ -3,7 +3,7 @@
 Nutze folgenden Startbefehl im Agenten:
 
 ```markdown
-Nutze `AGENT_CUSTOM_INSTRUCTIONS.md` als globale Arbeitsgrundlage.
+Nutze `.github/agents/ElektronikDiagnoseAgent.agent.md` als globale Arbeitsgrundlage.
 Bearbeite jetzt `PROMPT_RASIERER_DIAGNOSE.md`.
 Arbeite streng phasenweise.
 Erstelle alle Analyse-Dateien im Ordner `analysis/`.
